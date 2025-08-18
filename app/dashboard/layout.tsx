@@ -1,6 +1,6 @@
 import type React from "react"
 import { ThemeProvider } from "@/components/theme-provider"
-import Sidebar from "@/components/Sidebar"
+import Sidebar from "@/components/sidebar"
 
 
 
