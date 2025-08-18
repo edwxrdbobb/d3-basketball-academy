@@ -9,7 +9,7 @@ import Footer from "@/components/Footer"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "D3 Basketball Academy - Empowering Champions",
+  title: "D3 Basketball Academy - Empowering Champions from Sierra Leone",
   description:
     "Youth-driven sports development center in Freetown, Sierra Leone. Basketball training, academic support, and life mentorship for ages 6-21.",
   keywords: "basketball, academy, Sierra Leone, youth sports, training, education",
